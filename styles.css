@@ -1,5 +1,5 @@
 :root{
-  --bg:#0a0a0a;--surface:#111111;--accent:#ff3d00;--accent2:#ffbe00;
+  --bg:#0a0a0a;--surface:#111111;--accent:#7B2FFF;--accent2:#B84CFF;
   --text:#f0ede8;--muted:#8a8a8a;--border:#222;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -110,8 +110,8 @@ p.body{color:#a8a8a8;line-height:1.9;margin-bottom:1.3rem}
 /* ---------- Pricing ---------- */
 .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
 .price{border:1px solid var(--border);padding:2.6rem 2rem;display:flex;flex-direction:column;position:relative;transition:border-color .25s,transform .25s,background .25s}
-.price:hover{border-color:var(--accent);transform:translateY(-4px);background:#0f0a08}
-.price.featured{border-color:#3a2a1a}
+.price:hover{border-color:var(--accent);transform:translateY(-4px);background:#100b18}
+.price.featured{border-color:#35224d}
 .price-badge{position:absolute;top:-12px;left:2rem;background:var(--accent2);color:#000;font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;padding:.3rem .7rem}
 .price-tier{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:1px;line-height:1}
 .price-sub{font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:.5rem 0 1.2rem}
